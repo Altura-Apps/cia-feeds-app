@@ -26,7 +26,7 @@
     "@supabase/supabase-js": "^2.105.4",
     "bcryptjs": "^3.0.3",
     "jose": "^6.2.3",
-    "next": "16.2.6",
+    "next": "16.2.12",
     "next-auth": "^4.24.14",
     "openai": "^6.37.0",
     "papaparse": "^5.5.3",
